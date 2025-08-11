@@ -1,0 +1,121 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Bitcount Single", system-ui;
+    color: aliceblue;
+}
+#logo{
+    width: 100px;
+    margin-left: 30px;
+    margin-top: 30px;
+}
+.head{
+    display: flex;
+    justify-content: space-between;
+    height: 90px;
+    background-color: black;
+    position: sticky;
+    top: 0;
+}
+h3{
+    margin-top: 34px;
+    font-size: 40px;
+}
+input{
+    width: 70pxpx;
+    height: 20px;
+    margin-top: 45px;
+    margin-right: 30px;
+    border-radius: 12px;
+}
+.background-video {
+   width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.banner-text {
+  position: absolute;
+  top: 30%;
+  width: 100%;
+  text-align: center;
+  color: white;
+  font-family: 'Orbitron', sans-serif;
+  text-shadow: 2px 2px 10px #000;
+background-color: rgba(0, 0, 0, 0);
+}
+.row{
+    width: 100%;
+    height: 510px;
+    background-color: #000;
+    display: flex;
+    justify-content: left;
+    margin: -3px;
+}
+.col{
+    width: 300px;
+    height: 400px;
+    margin: 10px;
+    cursor: pointer;
+}
+.game{
+    width: 250px;
+    height: 350px;
+    border-radius: 20px;
+}
+h2{
+    text-align: center;
+    background-color: #000;
+    color: aliceblue;
+    padding-bottom: 20px;
+    padding-top: 20px;
+    text-decoration: underline;
+
+}
+img:hover{
+    transform: scale(1.1);
+}
+.row1{
+     width: 100%;
+    height: 510px;
+    background-color: #000;
+    display: flex;
+    justify-content: left;
+    margin: -3px;
+}
+button{
+    background-color: rgb(255, 140, 0);
+    color: #000;
+    border-radius: 5px;
+    width: 70pxpx;
+
+}
+h5{
+    font-size: 20px;
+
+}
+h5:hover{
+    transform: scale(1.1);
+}
+footer{
+    background-color: black;
+    width: 100%;
+    height: 210px;
+    text-align: center;
+   
+}
+.footer{
+    display: flex;
+    justify-content: space-around;
+}
+footer h4{
+    font-size: larger;
+    color: rgb(141, 134, 134);
+}
+.footer p{
+    color: rgb(255, 255, 255);
+}
+a:hover{
+    transform: scale(1.1);
+}
+
